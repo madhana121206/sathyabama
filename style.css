@@ -1,0 +1,175 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+
+    background-image:
+        linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+        url("background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    min-height: 100vh;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+
+header {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+}
+
+header img {
+    width: 120px;
+    height: 120px;
+    display: block;
+    margin: 0 auto 20px;
+}
+
+header h1 {
+    text-align: center;
+    font-size: 25px;
+    margin: 15px;
+}
+
+header h2 {
+    text-align: center;
+    font-size: 22px;
+    margin: 15px;
+}
+
+/* Departments and Timings */
+
+.main-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 100%;
+    margin-top: 20px;
+    padding: 20px 40px;
+    box-sizing: border-box;
+}
+
+.departments {
+    text-align: left;
+}
+
+.departments h2 {
+    color: red;
+    font-size: 30px;
+}
+
+.departments h5 {
+    color: white;
+    font-size: 20px;
+    margin: 25px 0;
+}
+
+.timing {
+    text-align: right;
+}
+
+.timing h3 {
+    color: red;
+    font-size: 30px;
+}
+
+.timing p {
+    color: white;
+    font-size: 20px;
+}
+
+/* Department Boxes */
+
+.department-boxes {
+    display: flex;
+    justify-content: space-around;
+    gap: 25px;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 20px;
+}
+
+.box {
+    width: 30%;
+    padding: 30px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    border-radius: 15px;
+}
+
+.cse {
+    color: #FFD166;
+}
+
+.ece {
+    color: #70D6FF;
+}
+
+.eee {
+    color: #A8E6CF;
+}
+
+.box p {
+    color: white;
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* About and Contact */
+
+.info-section {
+    text-align: center;
+    color: white;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    padding: 40px;
+}
+
+.info-section h2 {
+    color: #FFD166;
+    font-size: 30px;
+}
+
+.info-section p {
+    font-size: 18px;
+    line-height: 1.8;
+}
+
+/* Navigation */
+
+nav {
+    margin-top: 60px;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+nav a {
+    margin: 0 20px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+nav a:hover {
+    color: #D8B4A0;
+}
+
+/* Footer */
+
+footer {
+    text-align: center;
+    color: white;
+    margin-top: 50px;
+    padding: 25px;
+}
